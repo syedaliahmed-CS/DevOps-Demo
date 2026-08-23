@@ -1,2 +1,2 @@
 # DevOps-Demo
-Work for vs code
+Work for git bash
